@@ -1,0 +1,61 @@
+<!DOCTYPE html><html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hello Jose</title><style>
+    body {
+        font-family: Arial, sans-serif;
+        text-align: center;
+        margin-top: 100px;
+        background-color: #007BFF;
+        color: white;
+    }
+
+    h1 {
+        color: white;
+    }
+
+    #message {
+        font-size: 24px;
+        margin: 30px;
+        color: white;
+        transition: opacity 1s;
+    }
+</style>
+
+</head>
+<body><h1>Hello Jose!</h1>
+
+<div id="message">
+    Welcome! Messages will appear automatically...
+</div>
+
+<script>
+    const messages = [
+        "Hello uko aje?, how are you doing today?",
+        "It's Friday and I hope you're having a wonderful day.",
+        "Remember to smile and enjoy the weekend ahead.",
+        "Remember to stay safe take care meehnnn!",
+        "Thats the message for today."
+    ];
+
+    let index = 0;
+
+    function showNextMessage() {
+        if (index < messages.length) {
+            document.getElementById("message").innerHTML = messages[index];
+            index++;
+        } else {
+            clearInterval(autoScroll);
+            document.getElementById("message").innerHTML =
+            "Soma sasa😂";
+        }
+    }
+
+    showNextMessage();
+
+    const autoScroll = setInterval(showNextMessage, 3000);
+</script>
+
+</body>
+</html>
